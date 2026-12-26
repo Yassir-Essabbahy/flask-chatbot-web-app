@@ -1,14 +1,9 @@
-# Automated Customer Support Chatbot — Flask & Python
+# Flask Customer Support Chatbot
 
-[![Python Version](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-Web%20Framework-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![Frontend](https://img.shields.io/badge/Frontend-HTML5%20%2F%20CSS3%20%2F%20JS-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://yessirdev.vercel.app)
+Python and Flask chatbot prototype with a web-based chat interface.
 
-An automated customer support chatbot web application built with Python and Flask. Designed to streamline client inquiries, provide real-time automated assistance, and manage conversation sessions through an accessible chat interface.
-
-📁 **[Featured on Portfolio](https://yessirdev.vercel.app)**
-
----
+- Intent matching and automated responses
+- JSON API and conversation sessions
 
 ## 💡 Features
 
@@ -54,5 +49,5 @@ An automated customer support chatbot web application built with Python and Flas
 
 ## 👨‍💻 Author
 
-**Yassir ESSABAHY** — Software & Game Developer  
-* Portfolio: [yessirdev.vercel.app](https://yessirdev.vercel.app) | LinkedIn: [linkedin.com/in/yessir001](https://www.linkedin.com/in/yessir001/)
+**Yassir ESSABAHY** - Software & Game Developer  
+* Portfolio: [yassir-essabbahy.cv](https://yassir-essabbahy.cv) | LinkedIn: [linkedin.com/in/yessir001](https://www.linkedin.com/in/yessir001/)
